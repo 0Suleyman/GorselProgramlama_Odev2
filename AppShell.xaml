@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="GorselProgramlama_Odev2.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:GorselProgramlama_Odev2"
+    FlyoutBehavior="Flyout"
+    Title="Görsel Programlama Ödev 2">
+
+    <FlyoutItem Title="Ana Sayfa">
+        <FlyoutItem.Icon>
+            <FileImageSource File="ana_sayfa.png" />
+        </FlyoutItem.Icon>
+        <ShellContent ContentTemplate="{DataTemplate local:MainPage}"
+                      Route="MainPage" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Kredi Hesaplama">
+        <FlyoutItem.Icon>
+            <FileImageSource File="kredi_hesaplama.png" />
+        </FlyoutItem.Icon>
+        <ShellContent ContentTemplate="{DataTemplate local:KrediHesaplamaSayfası}"
+                      Route="KrediHesaplamaSayfası" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Vücut Kitle İndeksi">
+        <FlyoutItem.Icon>
+            <FileImageSource File="vki.png" />
+        </FlyoutItem.Icon>
+        <ShellContent ContentTemplate="{DataTemplate local:VucutKitleIndeksiSayfasi}"
+                      Route="VucutKitleIndeksiSayfasi" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="RGB Renk Seçici">
+        <FlyoutItem.Icon>
+            <FileImageSource File="rgb_renk.png" />
+        </FlyoutItem.Icon>
+        <ShellContent ContentTemplate="{DataTemplate local:RGBRenkSeciciSayfasi}"
+                      Route="RGBRenkSeciciSayfasi" />
+    </FlyoutItem>
+
+</Shell>

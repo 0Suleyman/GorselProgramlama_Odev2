@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GorselProgramlama_Odev2.RGBRenkSeciciSayfasi"
+             Title="RGB Renk Seçici">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <Label Text="RGB Renk Seçici"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Kırmızı (Red)"
+                   FontAttributes="Bold" />
+
+            <Slider x:Name="sliderRed"
+                    Minimum="0"
+                    Maximum="255"
+                    Value="120" />
+
+            <Label x:Name="lblRed"
+                   Text="Kırmızı: 120"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Yeşil (Green)"
+                   FontAttributes="Bold" />
+
+            <Slider x:Name="sliderGreen"
+                    Minimum="0"
+                    Maximum="255"
+                    Value="120" />
+
+            <Label x:Name="lblGreen"
+                   Text="Yeşil: 120"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Mavi (Blue)"
+                   FontAttributes="Bold" />
+
+            <Slider x:Name="sliderBlue"
+                    Minimum="0"
+                    Maximum="255"
+                    Value="120" />
+
+            <Label x:Name="lblBlue"
+                   Text="Mavi: 120"
+                   HorizontalOptions="Center" />
+
+            <Border x:Name="renkAlani"
+                    HeightRequest="100"
+                    Stroke="Gray"
+                    StrokeThickness="1"
+                    BackgroundColor="#787878"
+                    StrokeShape="RoundRectangle 15" />
+
+            <Label Text="Oluşturulan Renk Kodu"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label x:Name="lblHex"
+                   Text="#787878"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Button Text="Renk Kodunu Kopyala"
+                    BackgroundColor="#263238"
+                    TextColor="White"
+                    Clicked="BtnKopyala_Clicked" />
+
+            <Button Text="Rastgele Renk Oluştur"
+                    BackgroundColor="#B21F1F"
+                    TextColor="White"
+                    Clicked="BtnRastgele_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

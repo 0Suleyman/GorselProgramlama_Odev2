@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GorselProgramlama_Odev2.KrediHesaplamaSayfası"
+             Title="Kredi Hesaplama">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="18">
+
+            <Label Text="Kredi Hesaplama"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Kredi Türü"
+                   FontAttributes="Bold" />
+
+            <Picker x:Name="pickerKrediTuru"
+                    Title="Kredi türünü seçiniz">
+                <Picker.Items>
+                    <x:String>İhtiyaç Kredisi</x:String>
+                    <x:String>Konut Kredisi</x:String>
+                    <x:String>Taşıt Kredisi</x:String>
+                    <x:String>Ticari Kredi</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Kredi Tutarı (TL)"
+                   FontAttributes="Bold" />
+
+            <Entry x:Name="txtKrediTutari"
+                   Placeholder="Örn: 150000"
+                   Keyboard="Numeric" />
+
+            <Label Text="Aylık Faiz Oranı (%)"
+                   FontAttributes="Bold" />
+
+            <Entry x:Name="txtFaizOrani"
+                   Placeholder="Örn: 1.62"
+                   Keyboard="Numeric" />
+
+            <Label Text="Vade (Ay)"
+                   FontAttributes="Bold" />
+
+            <Slider x:Name="sliderVade"
+                    Minimum="1"
+                    Maximum="120"
+                    Value="12" />
+
+            <Label x:Name="lblVade"
+                   Text="Vade: 12 Ay"
+                   HorizontalOptions="Center" />
+
+            <Button Text="Krediyi Hesapla"
+                    BackgroundColor="#B21F1F"
+                    TextColor="White"
+                    Clicked="BtnHesapla_Clicked" />
+
+            <Border Padding="15"
+                    Stroke="#D0D0D0"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label Text="Hesaplama Sonucu"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center" />
+
+                    <Label x:Name="lblAylikTaksit"
+                           Text="Aylık Taksit: ₺"
+                           FontSize="16" />
+
+                    <Label x:Name="lblToplamOdeme"
+                           Text="Toplam Ödeme: ₺"
+                           FontSize="16" />
+
+                    <Label x:Name="lblToplamFaiz"
+                           Text="Toplam Faiz: ₺"
+                           FontSize="16" />
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
